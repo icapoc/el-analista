@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.icapoc.ElAnalista</id>
+  <name>El Analista</name>
+  <summary>Diagnose and optimize Fedora Linux boot time (systemd)</summary>
+  <summary xml:lang="es">Diagnostica y optimiza el tiempo de arranque de Fedora Linux (systemd)</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.icapoc">
+    <name>icapoc</name>
+  </developer>
+  <description>
+    <p>
+      El Analista is a native GTK 4 and Libadwaita application for Fedora Linux Workstation
+      that analyzes systemd boot timings, classifies the risk level of each service, and
+      allows safely disabling or masking non-essential units with PolicyKit and one-click rollback.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.icapoc.ElAnalista.desktop</launchable>
+  <url type="homepage">https://github.com/icapoc/el-analista</url>
+  <url type="bugtracker">https://github.com/icapoc/el-analista/issues</url>
+  <releases>
+    <release version="1.0.0" date="2026-12-15"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

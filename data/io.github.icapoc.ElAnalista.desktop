@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=El Analista
+Comment=Diagnose and optimize Fedora Linux boot time (systemd)
+Comment[es]=Diagnostica y optimiza el tiempo de arranque de Fedora Linux (systemd)
+Exec=el-analista
+Icon=io.github.icapoc.ElAnalista
+StartupWMClass=io.github.icapoc.ElAnalista
+Terminal=false
+Categories=System;Settings;GTK;
+Keywords=systemd;boot;arranque;fedora;servicios;inicio;analista;
+StartupNotify=true

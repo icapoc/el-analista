@@ -1,0 +1,154 @@
+/* Estilos nativos GTK4 + Libadwaita para El Analista */
+
+.metric-card {
+    background-color: @card_bg_color;
+    border-radius: 12px;
+    padding: 14px 16px;
+    border: 1px solid alpha(@window_fg_color, 0.08);
+}
+
+.metric-label {
+    font-size: 12px;
+    font-weight: 600;
+    opacity: 0.72;
+}
+
+.metric-value {
+    font-size: 24px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.metric-sub {
+    font-size: 12px;
+    opacity: 0.78;
+}
+
+.badge {
+    border-radius: 999px;
+    padding: 2px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.badge-safe {
+    background-color: alpha(@success_color, 0.16);
+    color: @success_color;
+}
+
+.badge-caution {
+    background-color: alpha(@warning_color, 0.18);
+    color: @warning_color;
+}
+
+.badge-critical {
+    background-color: alpha(@error_color, 0.16);
+    color: @error_color;
+}
+
+.badge-unknown {
+    background-color: alpha(@window_fg_color, 0.10);
+    color: alpha(@window_fg_color, 0.78);
+}
+
+.badge-state {
+    background-color: alpha(@accent_bg_color, 0.14);
+    color: @accent_color;
+}
+
+.badge-state-off {
+    background-color: alpha(@window_fg_color, 0.09);
+    color: alpha(@window_fg_color, 0.68);
+}
+
+.time-pill {
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    padding: 2px 8px;
+    border-radius: 8px;
+}
+
+.time-high {
+    background-color: alpha(@error_color, 0.16);
+    color: @error_color;
+}
+
+.time-medium {
+    background-color: alpha(@warning_color, 0.18);
+    color: @warning_color;
+}
+
+.time-low {
+    background-color: alpha(@accent_bg_color, 0.14);
+    color: @accent_color;
+}
+
+.legend-dot {
+    min-width: 11px;
+    min-height: 11px;
+    border-radius: 999px;
+}
+
+.phase-firmware {
+    background-color: #8f63d2;
+}
+
+.phase-loader {
+    background-color: #3584e4;
+}
+
+.phase-kernel {
+    background-color: #2ec27e;
+}
+
+.phase-initrd {
+    background-color: #e5a50a;
+}
+
+.phase-userspace {
+    background-color: #e66100;
+}
+
+.detail-box {
+    padding: 10px 14px 12px 14px;
+}
+
+.detail-advice {
+    background-color: alpha(@accent_bg_color, 0.08);
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+.chain-row-card {
+    padding: 8px 12px;
+}
+
+.chain-at {
+    font-family: monospace;
+    font-size: 12px;
+    opacity: 0.78;
+}
+
+.chain-delta-high {
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 12px;
+    color: @error_color;
+}
+
+.chain-delta-medium {
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 12px;
+    color: @warning_color;
+}
+
+.chain-delta-low {
+    font-family: monospace;
+    font-weight: 600;
+    font-size: 12px;
+    color: @success_color;
+}

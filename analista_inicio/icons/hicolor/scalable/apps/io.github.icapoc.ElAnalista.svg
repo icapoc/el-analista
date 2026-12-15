@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c6eb4"/>
+      <stop offset="100%" stop-color="#294172"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="needleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce7f7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base estilo GNOME HIG con volumen inferior -->
+  <rect x="10" y="14" width="108" height="108" rx="26" fill="#182745"/>
+  <rect x="10" y="8" width="108" height="108" rx="26" fill="url(#bgGrad)"/>
+  <rect x="11.5" y="9.5" width="105" height="105" rx="24.5" fill="none" stroke="url(#rimGrad)" stroke-width="2"/>
+
+  <!-- Dial interior sutil -->
+  <circle cx="64" cy="64" r="38" fill="#1b2d4f" fill-opacity="0.55"/>
+
+  <!-- Pista del velocímetro -->
+  <path d="M 32.9 82.0 A 36 36 0 1 1 95.1 82.0"
+        fill="none" stroke="#ffffff" stroke-opacity="0.16"
+        stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Segmento verde (arranque rápido) -->
+  <path d="M 32.9 82.0 A 36 36 0 0 1 51.7 30.2"
+        fill="none" stroke="#2ec27e"
+        stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Segmento amarillo (precaución) -->
+  <path d="M 55.2 29.1 A 36 36 0 0 1 84.5 34.4"
+        fill="none" stroke="#f5c211"
+        stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Segmento naranja/rojo (lento) -->
+  <path d="M 87.3 36.7 A 36 36 0 0 1 95.1 82.0"
+        fill="none" stroke="#e66100"
+        stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Aguja apuntando a zona óptima (verde) -->
+  <polygon points="60.5,67.5 67.5,60.5 41.0,40.0" fill="url(#needleGrad)"/>
+  <circle cx="64" cy="64" r="7.5" fill="#ffffff"/>
+  <circle cx="64" cy="64" r="3.2" fill="#294172"/>
+
+  <!-- Rayo de arranque en la base -->
+  <polygon points="66,81 57,94 63.5,94 61.5,104 71,90.5 64.5,90.5" fill="#57e389"/>
+</svg>
