@@ -2,6 +2,20 @@
 
 Native desktop application for **Fedora Linux Workstation** (**GTK 4 + Libadwaita**) to diagnose slow `systemd` boot services and safely optimize startup times with reversible changes.
 
+## Screenshots
+
+### Summary (Light & Dark)
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![Summary Light](docs/screenshots/summary-light.png) | ![Summary Dark](docs/screenshots/summary-dark.png) |
+
+### Services (Light & Dark)
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![Services Light](docs/screenshots/services-light.png) | ![Services Dark](docs/screenshots/services-dark.png) |
+
 ## Features
 
 - **Visual boot summary**: measures `firmware`, `loader`, `kernel`, `initrd`, and `userspace` via `systemd-analyze time`, with a proportional phase bar and comparison against the previous boot.
